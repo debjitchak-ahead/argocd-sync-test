@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/<your-org>/<repo>.git
+    repoURL: https://github.com/debjitchak-ahead/argocd-sync-test.git
     targetRevision: main
     path: helm-charts/test-helm-chart
 
